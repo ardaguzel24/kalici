@@ -1,0 +1,27 @@
+{
+  "name": "todo-w03-typeorm",
+  "version": "1.0.0",
+  "description": "Week 03 Todo App with TypeORM + Postgres + Zod",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "mig:run": "node migrate-run.js",
+    "mig:revert": "node migrate-revert.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "typeorm": "^0.3.20",
+    "uuid": "^9.0.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
